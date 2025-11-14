@@ -1,0 +1,15 @@
+.footer {
+  position: fixed;
+  bottom: 0;
+  font-size: 1.2em;
+  font-weight: bold;
+  background-color: #4f46e5;
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.item {
+  margin: 50px;
+}
